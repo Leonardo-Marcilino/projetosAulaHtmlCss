@@ -1,0 +1,17 @@
+.wpp{
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+
+    width: 30px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: rgba(17, 12, 46, 0.15) 0px 48px 100px 0px;
+    background-color: #2B358E;
+
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}

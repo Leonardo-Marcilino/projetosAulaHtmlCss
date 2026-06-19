@@ -1,0 +1,99 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    font-family: sans-serif;
+    list-style: none;
+}
+
+body{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 100px;
+}
+.cabecalho{
+    width: 100%;
+    padding: 30px 120px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+    & .navbar{
+        display: flex;
+        gap: 80px;
+
+        & a{
+           color: black; 
+           transition: 0.8s;
+        }
+        & a:hover{
+            color: blue;
+        }
+    }
+
+    & .btn{
+        width: 80px;
+        border: 1px solid black;
+        padding: 10px 10px;
+        
+        display: flex;
+        align-items: center;
+        & a{
+          
+            list-style: none;
+            border-radius: 10px;
+            text-align: center;
+
+            transition: 0.5s;
+            color: black;
+        }
+        & a:hover{
+            background-color: blue;
+            color: white;
+            border-color: white;
+        }
+    }
+}
+
+.container{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container .content{
+    width: 500px;
+    height: auto;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+.lista{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+.lista .item{
+    width: 200px;
+    padding: 10px 10px;
+    list-style: none;
+    border: 1px solid black;
+    border-radius: 10px;
+    text-align: center;
+
+    transition: 0.5s;
+    color: black;
+}
+.item:hover{
+    background-color: blue;
+    color: white;
+    border-color: white;
+}
